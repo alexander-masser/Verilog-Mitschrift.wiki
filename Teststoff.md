@@ -1,0 +1,30 @@
+# Theorie
+- Für was brauchst man HDL?
+- Für was braucht man Wafer/Was ist ein Wafer?
+- Wie läuft ein HDL Programm? (Parallel, nicht sequentiell)
+- Was ist ein Synthese Tool?
+- Wahrheitstabellen
+- Wissen das man Divisionen vermeiden soll
+- Was ist BGA
+- Was ist DUT/Testbench?
+- Was sind...
+	- direkte Tests?
+	- Zufallswert Tests (Constrained Random Tests)?
+- Wissen über UVM
+- Formal Verifikation
+- Blockdiagramme
+# Programmierung
+- Wissen es gibt Verilog/System Verilog
+- Was ist ein Modul?
+- Wie sieht ein Programm aus?
+- Ports
+	- Programmieren
+	- Unterschied Output/Input
+	- KEIN INPUT REG
+- Datentypen
+	- wire
+	- reg
+	- &rarr; Kleine Beispiele dazu
+- Signalzustände
+- Primitives (Nur wissen dass es sie gibt)
+- KEIN `always` oder `logic`
